@@ -1,0 +1,19 @@
+[0.402s] Invoking command in '/workspace/planner/ros2_ws/build/planner_pkg': PYTHONPATH=/workspace/planner/ros2_ws/build/planner_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/planner/ros2_ws/install/planner_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/planner/ros2_ws/build/planner_pkg/build --no-deps symlink_data --force
+[0.591s] running develop
+[0.672s] running egg_info
+[0.672s] writing planner_pkg.egg-info/PKG-INFO
+[0.672s] writing dependency_links to planner_pkg.egg-info/dependency_links.txt
+[0.672s] writing entry points to planner_pkg.egg-info/entry_points.txt
+[0.672s] writing requirements to planner_pkg.egg-info/requires.txt
+[0.672s] writing top-level names to planner_pkg.egg-info/top_level.txt
+[0.674s] reading manifest file 'planner_pkg.egg-info/SOURCES.txt'
+[0.674s] writing manifest file 'planner_pkg.egg-info/SOURCES.txt'
+[0.675s] running build_ext
+[0.676s] Creating /workspace/planner/ros2_ws/install/planner_pkg/lib/python3.10/site-packages/planner-pkg.egg-link (link to .)
+[0.676s] Installing planner script to /workspace/planner/ros2_ws/install/planner_pkg/lib/planner_pkg
+[0.677s] 
+[0.677s] Installed /workspace/planner/ros2_ws/build/planner_pkg
+[0.677s] running symlink_data
+[0.677s] symbolically linking /workspace/planner/ros2_ws/build/planner_pkg/resource/planner_pkg -> /workspace/planner/ros2_ws/install/planner_pkg/share/ament_index/resource_index/packages
+[0.677s] symbolically linking /workspace/planner/ros2_ws/build/planner_pkg/package.xml -> /workspace/planner/ros2_ws/install/planner_pkg/share/planner_pkg
+[0.694s] Invoked command in '/workspace/planner/ros2_ws/build/planner_pkg' returned '0': PYTHONPATH=/workspace/planner/ros2_ws/build/planner_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/planner/ros2_ws/install/planner_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /workspace/planner/ros2_ws/build/planner_pkg/build --no-deps symlink_data --force

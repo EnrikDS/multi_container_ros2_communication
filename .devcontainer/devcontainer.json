@@ -1,0 +1,24 @@
+{
+  "name": "ros2-dev",
+
+  // Usa la imagen que tú ya has construido con Docker build -t ros2-dev:humble .
+  "image": "ros2-dev:humble",
+
+  // Aquí es donde metemos los DNS 👇
+  "runArgs": [
+    "--dns", "1.1.1.1",
+    "--dns", "8.8.8.8"
+  ],
+
+  // Dónde vivirás dentro del contenedor
+  "workspaceFolder": "/workspace",
+
+  // Montajes de tu código local dentro del contenedor
+  "mounts": [
+    "source=${localWorkspaceFolder}/planner,target=/workspace/planner,type=bind",
+    "source=${localWorkspaceFolder}/robot,target=/workspace/robot,type=bind"
+  ],
+
+  // Usuario dentro del contenedor. Ahora mismo estás trabajando como root, así que root.
+  "remoteUser": "root"
+}

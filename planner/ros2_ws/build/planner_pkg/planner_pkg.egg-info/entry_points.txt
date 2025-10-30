@@ -1,0 +1,3 @@
+[console_scripts]
+planner = planner_pkg.planner_node:main
+

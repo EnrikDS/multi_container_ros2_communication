@@ -1,0 +1,23 @@
+{
+  "name": "ros2-dev",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
+  "runArgs": [
+    "--network=host"
+  ],
+  "workspaceFolder": "/workspace",
+  "mounts": [
+    "source=${localWorkspaceFolder}/planner,target=/workspace/planner,type=bind",
+    "source=${localWorkspaceFolder}/robot,target=/workspace/robot,type=bind"
+  ],
+  "remoteUser": "root",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "remote.downloadExtensionsLocally": true
+      }
+    }
+  }
+}
